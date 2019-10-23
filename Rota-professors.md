@@ -3,7 +3,7 @@
 ## CREATE professor
 	POST - localhost:8000/professors
 
-**Examplo request**
+**Exemplo de request body**
 ```json
 {
 	"user_id": 2,
@@ -24,6 +24,15 @@
 
 ## UPDATE professor
 	PUT - localhost:8000/professors/<id>
+
+**Exemplo de request body**
+```json
+{
+	"user_id": 2,
+        "*":"*"
+}
+```
+_*Obs: os campos que deseja editar_
 
 ## DELETE professor
 	DELETE - localhost:8000/professors/<id>
