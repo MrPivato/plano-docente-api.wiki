@@ -7,3 +7,5 @@
 * [Documentação da Rota professors](https://github.com/MrPivato/plano-docente-api/wiki/Rota-professors#documenta%C3%A7%C3%A3o-rota-professors)
 
 * [Documentação da Rota niveis_ensino](https://github.com/MrPivato/plano-docente-api/wiki/Rota-niveis_ensino#documenta%C3%A7%C3%A3o-rota-niveis_ensino)
+
+* [Documentação da Rota ciclos_letivos](https://github.com/MrPivato/plano-docente-api/wiki/Rota-ciclos_letivos#documenta%C3%A7%C3%A3o-rota-ciclos_letivos)
