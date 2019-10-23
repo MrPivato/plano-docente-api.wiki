@@ -3,3 +3,5 @@
 ## Rotas
 
 * [Documentação da Rota users](https://github.com/MrPivato/plano-docente-api/wiki/Rota-users#documenta%C3%A7%C3%A3o-rota-users)
+
+* [Documentação da Rota professors](https://github.com/MrPivato/plano-docente-api/wiki/Rota-professors#documenta%C3%A7%C3%A3o-rota-professors)
