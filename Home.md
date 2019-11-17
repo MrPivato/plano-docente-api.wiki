@@ -17,3 +17,5 @@
 * [Documentação Rota atendimentos](https://github.com/MrPivato/plano-docente-api/wiki/Rota-atendimentos#documenta%C3%A7%C3%A3o-rota-atendimentos)
 
 * [Documentação da Rota atividades_administrativas](https://github.com/MrPivato/plano-docente-api/wiki/Rota-atividades_administrativas#documenta%C3%A7%C3%A3o-rota-atividades_administrativas)
+
+* [Documentação da Rota atividades_extensao](https://github.com/MrPivato/plano-docente-api/wiki/Rota-atividades_extensao#documenta%C3%A7%C3%A3o-rota-atividades_extensao)
