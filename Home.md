@@ -11,3 +11,5 @@
 * [Documentação da Rota ciclos_letivos](https://github.com/MrPivato/plano-docente-api/wiki/Rota-ciclos_letivos#documenta%C3%A7%C3%A3o-rota-ciclos_letivos)
 
 * [Documentação da Rota cursos](https://github.com/MrPivato/plano-docente-api/wiki/Rota-cursos#documenta%C3%A7%C3%A3o-rota-cursos)
+
+* [Documentação da Rota componentes_curriculares](https://github.com/MrPivato/plano-docente-api/wiki/Rota-componentes_curriculares#documenta%C3%A7%C3%A3o-rota-componentes_curriculares)
