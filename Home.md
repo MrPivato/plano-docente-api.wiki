@@ -15,3 +15,5 @@
 * [Documentação da Rota componentes_curriculares](https://github.com/MrPivato/plano-docente-api/wiki/Rota-componentes_curriculares#documenta%C3%A7%C3%A3o-rota-componentes_curriculares)
 
 * [Documentação Rota atendimentos](https://github.com/MrPivato/plano-docente-api/wiki/Rota-atendimentos#documenta%C3%A7%C3%A3o-rota-atendimentos)
+
+* [Documentação da Rota atividades_administrativas](https://github.com/MrPivato/plano-docente-api/wiki/Rota-atividades_administrativas#documenta%C3%A7%C3%A3o-rota-atividades_administrativas)
