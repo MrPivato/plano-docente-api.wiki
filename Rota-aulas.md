@@ -8,18 +8,18 @@
 [
 	{
 		"id_professor": 2,
-		"curso_id": 1,
+		"curso_id": 2,
 		"componente_curricular_id": 1
 	},
 		{
-		"id_professor": 2,
-		"curso_id": 1,
-		"componente_curricular_id": 1
+		"id_professor": 5,
+		"curso_id": 3,
+		"componente_curricular_id": 2
 	},
 		{
-		"id_professor": 2,
-		"curso_id": 1,
-		"componente_curricular_id": 1
+		"id_professor": 8,
+		"curso_id": 4,
+		"componente_curricular_id": 3
 	}
 ]
 ```
