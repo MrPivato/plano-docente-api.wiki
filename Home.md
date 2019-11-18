@@ -25,3 +25,5 @@
 * [Documentação da Rota projetos_ensino](https://github.com/MrPivato/plano-docente-api/wiki/Rota-projetos_ensino#documenta%C3%A7%C3%A3o-rota-projetos_ensino)
 
 * [Documentação da Rota reunioes_formacao_docente](https://github.com/MrPivato/plano-docente-api/wiki/Rota-reunioes_formacao_docente#documenta%C3%A7%C3%A3o-rota-reunioes_formacao_docente)
+
+* [Documentação da Rota aulas](https://github.com/MrPivato/plano-docente-api/wiki/Rota-aulas#documenta%C3%A7%C3%A3o-rota-aulas)
